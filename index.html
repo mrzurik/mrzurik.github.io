@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brick Royale: Block Breaker</title>
+<meta name="description" content="A classic brick breaker with a modern twist: beat hundreds of levels on your own or race other players online. For Android.">
+<link rel="canonical" href="https://mrzurik.github.io/">
+<meta name="theme-color" content="#060a18">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brick Royale: Block Breaker">
+<meta property="og:description" content="Beat hundreds of levels on your own or race other players online.">
+<meta property="og:url" content="https://mrzurik.github.io/">
+<meta property="og:image" content="https://mrzurik.github.io/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preload" href="assets/russo-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <img class="logo" src="assets/logo.webp" width="880" height="337" alt="Brick Royale">
+      <h1>Smash every block. Beat everyone to it.</h1>
+      <p class="lead">A classic brick breaker with a modern twist: beat hundreds of levels on your own or race other players online.</p>
+      <div class="get">
+        <img src="assets/icon.png" width="66" height="66" alt="Brick Royale app icon">
+        <a class="play" href="https://play.google.com/store/apps/details?id=com.zurikgaming.brickroyale">
+          <svg viewBox="0 0 24 26" width="30" height="32" aria-hidden="true"><path fill="#00d2ff" d="M1.2 1C.8 1.300.6 1.800.6 2.500v21c0 .7.200 1.200.6 1.500L12.800 13z"/><path fill="#00f076" d="M16.700 9.100 3 1.200C2.300.8 1.700.7 1.200 1l11.600 12z"/><path fill="#ff3a44" d="M1.200 25c.5.3 1.100.2 1.800-.2l13.700-7.900-3.900-3.900z"/><path fill="#ffd500" d="m21.900 12-5.200-2.900-3.900 3.900 3.900 3.900 5.200-2.900c1.100-.6 1.100-1.500 0-2z"/></svg>
+          <span><small>Get it on</small>Google Play</span>
+        </a>
+      </div>
+      <p class="note">For Android phones and tablets</p>
+    </div>
+    <div class="field"><canvas id="field" width="720" height="1240" role="img" aria-label="A ball breaking a crown made of coloured bricks above a moving paddle"></canvas></div>
+  </div>
+</header>
+
+<main>
+  <section class="races">
+    <div class="wrap">
+      <h2>Eight players. Eight fields. One winner.</h2>
+      <p class="lead">Everyone clears their own field at the same time, and the fastest wins.</p>
+      <div class="lanes" id="lanes" aria-hidden="true"></div>
+      <ul class="facts">
+        <li><b>Private rooms</b> to play with friends</li>
+        <li><b>Local Wi-Fi races</b> when you are in the same place</li>
+        <li><b>Start boosts</b> to choose before every race</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="solo">
+    <div class="wrap solo-grid">
+      <div>
+        <h2>Hundreds of levels to clear on your own</h2>
+        <p>Move the paddle, bounce the ball and smash every block. Catch power-ups, fire blasters and set off explosive bricks. Any level can be replayed to improve your result.</p>
+      </div>
+      <dl class="modes">
+        <div><dt class="arcade">Arcade</dt><dd>Relaxed play, for a quick break.</dd></div>
+        <div><dt class="hard">Hard</dt><dd>For real experts.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="worlds">
+    <div class="wrap">
+      <h2>Pick a world, pick a paddle</h2>
+      <p class="lead">Collect worlds and paddle skins, open reward boxes and come back for daily bonuses.</p>
+    </div>
+    <ul class="strip" tabindex="0" aria-label="Worlds in the game">
+      <li><img src="assets/world-nebula.webp" alt="" loading="lazy"><img class="pad" src="assets/paddle-galaxy.webp" alt=""><span>Nebula</span></li>
+      <li><img src="assets/world-cyber.webp" alt="" loading="lazy"><img class="pad" src="assets/paddle-plasma.webp" alt=""><span>Cyber Grid</span></li>
+      <li><img src="assets/world-wind.webp" alt="" loading="lazy"><img class="pad" src="assets/paddle-aurora.webp" alt=""><span>Wind Monk</span></li>
+      <li><img src="assets/world-lava.webp" alt="" loading="lazy"><img class="pad" src="assets/paddle-inferno.webp" alt=""><span>Lava World</span></li>
+      <li><img src="assets/world-ice.webp" alt="" loading="lazy"><img class="pad" src="assets/paddle.webp" alt=""><span>Frozen Moon</span></li>
+      <li><img src="assets/world-blackhole.webp" alt="" loading="lazy"><img class="pad" src="assets/paddle-inferno.webp" alt=""><span>Event Horizon</span></li>
+    </ul>
+  </section>
+
+  <section class="ads">
+    <div class="wrap">
+      <h2>No forced ads</h2>
+      <p class="lead">No ads interrupting you every few levels. You decide when to watch one for a bonus.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.zurikgaming.brickroyale">
+        <svg viewBox="0 0 24 26" width="30" height="32" aria-hidden="true"><path fill="#00d2ff" d="M1.200 1C.8 1.300.6 1.800.6 2.500v21c0 .7.200 1.200.6 1.500L12.800 13z"/><path fill="#00f076" d="M16.700 9.100 3 1.200C2.300.8 1.700.7 1.200 1l11.600 12z"/><path fill="#ff3a44" d="M1.200 25c.5.3 1.100.2 1.800-.2l13.700-7.900-3.900-3.900z"/><path fill="#ffd500" d="m21.900 12-5.200-2.900-3.900 3.900 3.900 3.900 5.200-2.900c1.100-.6 1.100-1.500 0-2z"/></svg>
+        <span><small>Get it on</small>Google Play</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>Brick Royale by Zurik Gaming</span>
+  <nav><a href="privacy.html">Privacy Policy</a><a href="privacy.html#contact">Contact</a></nav>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
